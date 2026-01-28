@@ -1,1 +1,1 @@
-This is my Tech Journal for SEC-250 Computer & Network Security
+This is my Tech Journal for the Champlain College course SEC-250 Computer & Network Security. This will note all labs and activities for said course.
